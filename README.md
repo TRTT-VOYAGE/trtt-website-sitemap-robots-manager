@@ -77,7 +77,7 @@ Each image is the official visual asset used by that hub's own README. Select an
 
 ## Public Spider Web Connection
 
-This repository is listed in the [TRTT Voyage public Spider Web directory](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html) as a XML sitemap and robots.txt management workspace.
+This repository is listed in the [TRTT Voyage public Spider Web directory](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html) as an XML sitemap and robots.txt management workspace.
 
 - **Relationship:** Public portfolio discovery and navigation only.
 - **Technical dependency:** false.
